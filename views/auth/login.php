@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $errors = $errors ?? [];
 $old = $old ?? [];
 ?>

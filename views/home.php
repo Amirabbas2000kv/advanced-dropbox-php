@@ -1,4 +1,3 @@
-﻿
 <?php
 $basePath = rtrim(APP_BASE_PATH, '/');
 ?>

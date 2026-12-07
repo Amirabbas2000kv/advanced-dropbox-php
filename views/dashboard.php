@@ -1,4 +1,3 @@
-﻿
 <?php
 
 // Calculate user's storage usage.
