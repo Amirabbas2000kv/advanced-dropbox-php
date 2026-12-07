@@ -22,3 +22,5 @@ storage/
 .idea/
 .DS_Store
 Thumbs.db
+
+config/app.local.php
