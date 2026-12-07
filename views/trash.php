@@ -1,4 +1,3 @@
-
 <?php
 
 // Convert file size into a readable format
